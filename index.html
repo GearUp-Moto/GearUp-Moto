@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-brandDark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GearUp Moto | Doorstep Two-Wheeler Service & Repair in Vizag</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandOrange: '#FF6600',
+                        brandDark: '#121212',
+                        brandGrey: '#1E1E1E',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts Inter & Exo 2 (Sporty Italic Bold to match Logo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Base layout & dark theme enforcement */
+        html, body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212 !important;
+            color: #E5E7EB;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        /* Sporty italic logo typography */
+        .font-logo {
+            font-family: 'Exo 2', sans-serif;
+            font-style: italic;
+            font-weight: 900;
+        }
+        /* Invert native date picker calendar icon to match dark UI */
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body class="bg-brandDark text-gray-100 antialiased selection:bg-brandOrange selection:text-white w-full">
+
+    <!-- Notification Banner / Top Bar -->
+    <div class="bg-brandDark text-white text-xs sm:text-sm py-2 px-4 font-medium border-b border-gray-800 w-full">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 sm:gap-4 text-center">
+            <span>Ride Safe • Wear a Helmet. Save Lives.</span>
+            <span>🚀 Serving North Visakhapatnam | Doorstep Service & Pick-up/Drop Available!</span>
+            <span>Ride Safe • Wear a Helmet. Save Lives.</span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-[#121212]/95 backdrop-blur-md border-b border-gray-800 shadow-lg w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo / Title -->
+            <div class="flex items-center space-x-3">
+                <img id="headerLogoImg"
+                     src="https://drive.google.com/thumbnail?id=1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw&sz=w400"
+                     onerror="this.onerror=null; this.src='https://placehold.co/120x120/FF6600/FFFFFF?text=GM';"
+                     alt="GearUp Moto Logo"
+                     class="w-14 h-14 object-contain rounded-full shadow-md bg-white p-0.5 border border-gray-700">
+                <div>
+                    <span class="text-2xl sm:text-3xl font-logo tracking-tight text-white">GearUp <span class="text-brandOrange">Moto</span></span>
+                    <p class="text-xs text-gray-400 font-semibold italic tracking-wide">Two-Wheeler Service at Your Doorstep.</p>
+                </div>
+            </div>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 font-semibold text-sm">
+                <a href="#home" class="text-brandOrange hover:text-orange-400 transition">Home</a>
+                <a href="#services" class="text-gray-300 hover:text-brandOrange transition">Services & Pricing</a>
+                <a href="#why-us" class="text-gray-300 hover:text-brandOrange transition">Why Us & Areas</a>
+                <a href="#reviews" class="text-gray-300 hover:text-brandOrange transition">Reviews</a>
+                <a href="#contact" class="text-gray-300 hover:text-brandOrange transition">Contact Us</a>
+            </nav>
+
+            <!-- CTA Header Buttons -->
+            <div class="hidden sm:flex items-center space-x-3">
+                <a href="#booking" class="bg-brandOrange hover:bg-orange-600 text-white px-4 py-2.5 rounded-xl font-bold text-sm flex items-center space-x-2 shadow-md transition">
+                    <span>📝</span>
+                    <span>Book Service</span>
+                </a>
+                <a href="tel:+916305221347" class="bg-gray-800 hover:bg-gray-700 text-white px-4 py-2.5 rounded-xl font-bold text-sm flex items-center space-x-2 transition border border-gray-700">
+                    <span>📞</span>
+                    <span>Call Now</span>
+                </a>
+                <a href="https://wa.me/916305221347?text=Hi%20GearUp%20Moto,%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2.5 rounded-xl font-bold text-sm flex items-center space-x-2 shadow-md transition">
+                    <span>💬</span>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Top-Placed Booking Form -->
+    <section id="home" class="relative bg-brandDark text-white py-12 lg:py-20 overflow-hidden w-full">
+        <!-- Background decorative dot matrix -->
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#FF6600_1px,transparent_1px)] [background-size:16px_16px]"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Left Column: Booking Form Placed on the Left -->
+            <div id="booking" class="lg:col-span-6 w-full">
+                <div class="bg-brandGrey rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl border border-gray-800 relative">
+                    <div class="text-center mb-6">
+                        <!-- Brand Logo & Name Header -->
+                        <div class="inline-flex items-center justify-center space-x-3 mb-3 text-left">
+                            <img id="bookingLogoImg"
+                                 src="https://drive.google.com/thumbnail?id=1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw&sz=w400"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/120x120/FF6600/FFFFFF?text=GM';"
+                                 alt="GearUp Moto Logo"
+                                 class="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-full shadow-md bg-white p-0.5 border border-gray-700">
+                            <div>
+                                <span class="text-xl sm:text-2xl font-logo tracking-tight text-white block leading-none">GearUp <span class="text-brandOrange">Moto</span></span>
+                                <p class="text-[11px] text-gray-400 font-semibold italic tracking-wide mt-0.5">Two-Wheeler Service at Your Doorstep.</p>
+                            </div>
+                        </div>
+                        <span class="block text-brandOrange font-bold text-xs uppercase tracking-wider">Fast Direct Booking</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold mt-1 text-white">Book Your Service in 1 Minute</h2>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Fill in your details and select your service location in North Vizag.</p>
+                    </div>
+
+                    <!-- Integrated Booking Form -->
+                    <form id="bookingForm" onsubmit="handleFormSubmit(event)" class="space-y-4 sm:space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="fullName" class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Enter your name" class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-sm text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+                            </div>
+                            <div>
+                                <label for="phoneNumber" class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5">Phone Number *</label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-sm text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="vehicleModel" class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5">Vehicle Model &amp; Number *</label>
+                                <input type="text" id="vehicleModel" name="vehicleModel" required placeholder="e.g., Honda Activa - AP31XX1234" class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-sm text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+                            </div>
+                            <div>
+                                <label for="serviceType" class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5">Service Type *</label>
+                                <select id="serviceType" name="serviceType" onchange="toggleTimeSlot()" class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-sm text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+                                    <option value="Doorstep Service (At Home/Office)">Doorstep Service (At Home/Office)</option>
+                                    <option value="Pick-up & Drop Service">Pick-up &amp; Drop Service</option>
+                                    <option value="Emergency Repair / Breakdown">Emergency Repair / Breakdown</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Calendar Date & Time Slot Selection Side-by-Side -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div id="dateContainer">
+                                <label for="serviceDate" class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5">Preferred Service Date *</label>
+                                <div class="relative">
+                                    <input type="date" id="serviceDate" name="serviceDate" required onclick="openDatePickerSafely(this)" class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-sm text-white focus:ring-2 focus:ring-brandOrange focus:outline-none cursor-pointer disabled:bg-gray-800 disabled:text-gray-500 disabled:cursor-not-allowed">
+                                </div>
+                            </div>
+                            <div id="timeSlotContainer">
+                                <label for="timeSlot" class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5">Preferred Time Slot *</label>
+                                <select id="timeSlot" name="timeSlot" required class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-sm text-white focus:ring-2 focus:ring-brandOrange focus:outline-none disabled:bg-gray-800 disabled:text-gray-500 disabled:cursor-not-allowed">
+                                    <option value="06:00 AM - 07:00 AM">06:00 AM – 07:00 AM</option>
+                                    <option value="07:00 AM - 08:00 AM">07:00 AM – 08:00 AM</option>
+                                    <option value="08:00 AM - 09:00 AM">08:00 AM – 09:00 AM</option>
+                                    <option value="09:00 AM - 10:00 AM">09:00 AM – 10:00 AM</option>
+                                    <option value="10:00 AM - 11:00 AM">10:00 AM – 11:00 AM</option>
+                                    <option value="11:00 AM - 12:00 PM">11:00 AM – 12:00 PM</option>
+                                    <option value="12:00 PM - 01:00 PM">12:00 PM – 01:00 PM</option>
+                                    <option value="01:00 PM - 02:00 PM">01:00 PM – 02:00 PM</option>
+                                    <option value="02:00 PM - 03:00 PM">02:00 PM – 03:00 PM</option>
+                                    <option value="03:00 PM - 04:00 PM">03:00 PM – 04:00 PM</option>
+                                    <option value="04:00 PM - 05:00 PM">04:00 PM – 05:00 PM</option>
+                                    <option value="05:00 PM - 06:00 PM">05:00 PM – 06:00 PM</option>
+                                    <option value="06:00 PM - 07:00 PM">06:00 PM – 07:00 PM</option>
+                                    <option value="07:00 PM - 08:00 PM">07:00 PM – 08:00 PM</option>
+                                </select>
+                                <p id="emergencySlotNote" class="hidden text-xs text-brandOrange font-semibold mt-1">⚡ Emergency Breakdown: Date &amp; time slot disabled for immediate priority dispatch!</p>
+                            </div>
+                        </div>
+
+                        <!-- Location Picker Button & Address Box -->
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between flex-wrap gap-2">
+                                <label for="address" class="block text-xs sm:text-sm font-bold text-gray-200">Pin Service Location in North Vizag *</label>
+                                <button type="button" onclick="openGitHubLocationPicker()" class="bg-brandOrange hover:bg-orange-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition flex items-center space-x-1.5 shadow-md">
+                                    <span>📍</span>
+                                    <span>Use My Current GPS Location</span>
+                                </button>
+                            </div>
+                            <p class="text-[11px] text-gray-400">Click the button above to open our GPS map picker, tap your exact location, and click Confirm to auto-fill!</p>
+
+                            <div>
+                                <textarea id="address" name="address" rows="2" required placeholder="Your detected GPS location & maps link will appear here automatically when you click the button above..." class="w-full px-3.5 py-2.5 rounded-xl bg-brandDark border border-gray-700 text-xs sm:text-sm text-gray-200 focus:ring-2 focus:ring-brandOrange focus:outline-none"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="w-full bg-brandOrange hover:bg-orange-600 text-white font-extrabold py-3.5 sm:py-4 rounded-xl shadow-lg transition text-center text-sm sm:text-base flex items-center justify-center space-x-2">
+                            <span>🚀 Submit Booking Request</span>
+                        </button>
+
+                        <!-- Success Message Box -->
+                        <div id="success-box" class="hidden bg-green-950/60 border border-green-600 text-green-200 p-3.5 rounded-xl text-center text-xs sm:text-sm font-medium">
+                            🎉 Thank you! Your booking request with your pinned map location has been securely logged &amp; emailed!
+                        </div>
+
+                        <!-- Error Message Box -->
+                        <div id="error-box" class="hidden bg-red-950/60 border border-red-600 text-red-200 p-3.5 rounded-xl text-center text-xs sm:text-sm font-medium">
+                        ⚠️ Oops! Something went wrong submitting your booking. Please try again or call our helpline directly.
+                    </div>
+                </form>
+
+                <!-- Quick Booking Mode Footer Link (Hidden on normal site, shown only when ?book=1 is used) -->
+                    <div id="quickBookFullSiteLink" class="hidden mt-6 pt-4 border-t border-gray-800 text-center">
+                        <a href="?" onclick="exitQuickBookMode(event)" class="text-xs sm:text-sm text-gray-400 hover:text-brandOrange font-semibold transition inline-flex items-center space-x-1.5">
+                            <span>← Explore Full GearUp Moto Website &amp; Services</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Hero Value Proposition, Quick Highlights & Trust Points -->
+            <div id="heroCopyColumn" class="lg:col-span-6 space-y-6 lg:pt-2">
+                <span class="inline-block bg-brandOrange/20 text-brandOrange border border-brandOrange/30 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                    North Vizag's #1 Doorstep Bike Mechanics
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                    Expert Two-Wheeler Service, Tyre Repair &amp; Care <span class="text-brandOrange">At Your Doorstep</span>
+                </h1>
+                <p class="text-lg text-gray-300 font-normal leading-relaxed">
+                    Professional maintenance right at your home or office parking across North Vizag. Choose doorstep service or our pick-up &amp; drop option. No garage queues, 100% transparent pricing!
+                </p>
+
+                <!-- Primary Instant Action Row -->
+                <div class="flex flex-wrap gap-3 pt-1">
+                    <a href="tel:+916305221347" class="bg-brandGrey hover:bg-gray-800 text-white px-5 py-3.5 rounded-xl font-bold text-sm sm:text-base border border-gray-700 shadow-lg transition flex items-center space-x-2">
+                        <span>📞</span>
+                        <span>Call +91 6305221347</span>
+                    </a>
+                    <a href="https://wa.me/916305221347?text=Hi%20GearUp%20Moto,%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer" class="bg-green-600 hover:bg-green-700 text-white px-5 py-3.5 rounded-xl font-bold text-sm sm:text-base shadow-lg transition flex items-center space-x-2">
+                        <span>💬</span>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+
+                <!-- Service Key Highlights Strip -->
+                <div class="grid grid-cols-3 gap-3 pt-1">
+                    <div class="bg-brandGrey border border-gray-800 rounded-2xl p-3.5 text-center">
+                        <div class="text-brandOrange font-extrabold text-base sm:text-lg">₹299*</div>
+                        <div class="text-[11px] sm:text-xs text-gray-400 mt-0.5">General Service</div>
+                    </div>
+                    <div class="bg-brandGrey border border-gray-800 rounded-2xl p-3.5 text-center">
+                        <div class="text-brandOrange font-extrabold text-base sm:text-lg">6AM–8PM</div>
+                        <div class="text-[11px] sm:text-xs text-gray-400 mt-0.5">All 7 Days Open</div>
+                    </div>
+                    <div class="bg-brandGrey border border-gray-800 rounded-2xl p-3.5 text-center">
+                        <div class="text-brandOrange font-extrabold text-base sm:text-lg">North Vizag</div>
+                        <div class="text-[11px] sm:text-xs text-gray-400 mt-0.5">Doorstep &amp; Pickup</div>
+                    </div>
+                </div>
+
+                <!-- Compact Trust Highlights Card -->
+                <div class="bg-brandGrey/90 border border-gray-800 p-6 rounded-2xl shadow-xl space-y-3">
+                    <h3 class="text-base font-bold text-white flex items-center justify-between">
+                        <span>Why North Vizag Commuters Trust Us</span>
+                        <span class="text-xs bg-brandOrange/20 text-brandOrange px-2.5 py-0.5 rounded-full font-bold">⚡ Fast &amp; Reliable</span>
+                    </h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li class="flex items-start space-x-2.5">
+                            <span class="text-brandOrange font-bold">✓</span>
+                            <span class="text-gray-300"><strong class="text-white">Zero Hassle Doorstep Service:</strong> Mechanics bring professional tools to your home or office parking.</span>
+                        </li>
+                        <li class="flex items-start space-x-2.5">
+                            <span class="text-brandOrange font-bold">✓</span>
+                            <span class="text-gray-300"><strong class="text-white">Pick-up &amp; Drop Option:</strong> Safe bike transport to our studio for major repairs or detailing.</span>
+                        </li>
+                        <li class="flex items-start space-x-2.5">
+                            <span class="text-brandOrange font-bold">✓</span>
+                            <span class="text-gray-300"><strong class="text-white">Genuine Spares &amp; Upfront Pricing:</strong> Transparent quotes and full approval before work begins.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Complete Two-Wheeler Services Banner Showcase -->
+    <section id="bannerShowcase" class="bg-brandDark pb-12 pt-4 px-4 sm:px-6 lg:px-8 w-full">
+        <div class="max-w-7xl mx-auto">
+            <div class="rounded-3xl overflow-hidden shadow-2xl border-2 border-brandOrange/40 bg-brandGrey relative">
+                <!-- Primary Direct Thumbnail Image -->
+                <img id="servicesBannerImg"
+                     src="https://drive.google.com/thumbnail?id=158-VnCcuCP2KC_VMa1b-IQv9MMuS_CU7&sz=w1600"
+                     onerror="this.style.display='none'; document.getElementById('servicesBannerIframeWrapper').classList.remove('hidden');"
+                     alt="GearUp Moto Complete Two Wheeler Services"
+                     class="w-full h-auto object-cover block">
+
+                <!-- Fallback Responsive Iframe Preview -->
+                <div id="servicesBannerIframeWrapper" class="hidden w-full aspect-[16/10] bg-brandGrey">
+                    <iframe
+                        src="https://drive.google.com/file/d/158-VnCcuCP2KC_VMa1b-IQv9MMuS_CU7/preview"
+                        class="w-full h-full border-0"
+                        allow="autoplay"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges Bar -->
+    <section id="trustBadges" class="bg-brandDark py-12 border-y border-gray-800 shadow-sm w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-6 rounded-2xl bg-brandGrey border border-gray-800 shadow-lg">
+                <div class="w-12 h-12 bg-brandOrange/20 text-brandOrange rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl font-bold">🔧</div>
+                <h3 class="text-lg font-bold mb-2 text-white">Expert Mechanics</h3>
+                <p class="text-gray-400 text-sm">Skilled mechanics specialized in Honda, TVS, Hero, Bajaj, Yamaha, Suzuki, Royal Enfield &amp; scooters.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-brandGrey border border-gray-800 shadow-lg">
+                <div class="w-12 h-12 bg-brandOrange/20 text-brandOrange rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl font-bold">🛵</div>
+                <h3 class="text-lg font-bold mb-2 text-white">Ultimate Convenience</h3>
+                <p class="text-gray-400 text-sm">Doorstep service at your home or office parking, plus convenient pick-up &amp; drop across North Vizag.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-brandGrey border border-gray-800 shadow-lg">
+                <div class="w-12 h-12 bg-brandOrange/20 text-brandOrange rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl font-bold">🛡️</div>
+                <h3 class="text-lg font-bold mb-2 text-white">100% Transparent</h3>
+                <p class="text-gray-400 text-sm">Clear upfront estimates, genuine spares, honest inspection updates, and service assurance*.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview Section -->
+    <section id="services" class="py-20 bg-brandDark w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brandOrange font-bold text-sm tracking-wider uppercase">Our Expertise &amp; Packages</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4 text-white">Comprehensive Two-Wheeler Care</h2>
+                <p class="text-gray-400 text-base">From routine oil changes and tyre repairs to electrical and engine care, we keep your ride safe and smooth.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-brandGrey rounded-2xl p-8 shadow-md border border-gray-800 hover:border-brandOrange/50 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 bg-brandOrange/20 text-brandOrange rounded-xl flex items-center justify-center font-bold text-xl mb-6">⚙️</div>
+                        <h3 class="text-xl font-bold mb-3 text-white">General Service</h3>
+                        <p class="text-gray-400 text-sm mb-4">Engine oil replacement, brake inspection &amp; cleaning, chain lubrication/CVT clean, air filter &amp; spark plug check, and wash.</p>
+                        <ul class="space-y-1.5 text-xs text-gray-300 mb-6">
+                            <li>• Smooth throttle &amp; braking check</li>
+                            <li>• Ideal for every 3,000–5,000 km</li>
+                        </ul>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-gray-800">
+                        <span class="text-brandOrange font-bold text-sm">Starts @ ₹299 onwards</span>
+                        <a href="#booking" class="text-xs font-bold text-white hover:text-brandOrange transition">Book Now →</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-brandGrey rounded-2xl p-8 shadow-md border border-gray-800 hover:border-brandOrange/50 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 bg-brandOrange/20 text-brandOrange rounded-xl flex items-center justify-center font-bold text-xl mb-6">⚡</div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Engine, Tyre &amp; Electrical</h3>
+                        <p class="text-gray-400 text-sm mb-4">Puncture &amp; tyre care, battery jumpstart &amp; replacement, wiring diagnosis, starter/self issues, clutch tuning, and lighting repairs.</p>
+                        <ul class="space-y-1.5 text-xs text-gray-300 mb-6">
+                            <li>• Rapid fault &amp; breakdown support</li>
+                            <li>• Reliable components &amp; testing</li>
+                        </ul>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-gray-800">
+                        <span class="text-brandOrange font-bold text-sm">Expert Diagnostics</span>
+                        <a href="#booking" class="text-xs font-bold text-white hover:text-brandOrange transition">Book Now →</a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-brandGrey rounded-2xl p-8 shadow-md border border-gray-800 hover:border-brandOrange/50 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-12 w-12 bg-brandOrange/20 text-brandOrange rounded-xl flex items-center justify-center font-bold text-xl mb-6">🏍️</div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Periodic Maintenance</h3>
+                        <p class="text-gray-400 text-sm mb-4">Suspension &amp; steering check, brake pad/shoe replacement, cable lubrication, fuel system care, and complete safety inspection.</p>
+                        <ul class="space-y-1.5 text-xs text-gray-300 mb-6">
+                            <li>• Built for daily city commuters</li>
+                            <li>• Upfront approval before extra work</li>
+                        </ul>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-gray-800">
+                        <span class="text-brandOrange font-bold text-sm">Genuine Spares Used</span>
+                        <a href="#booking" class="text-xs font-bold text-white hover:text-brandOrange transition">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us & Coverage Area -->
+    <section id="why-us" class="py-20 bg-brandDark border-t border-gray-800 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-brandOrange font-bold text-sm tracking-wider uppercase">North Vizag's Trusted Mechanics</span>
+                <h2 class="text-3xl font-extrabold text-white">Covering Key Areas Across North Vizag</h2>
+                <p class="text-gray-400 leading-relaxed">
+                    Whether you are living in Madhurawada, working near IT SEZ, or parked along Beach Road towards Bheemili, our doorstep &amp; pickup service reaches you on time.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                    <div class="bg-brandGrey p-4 rounded-xl border border-gray-800 font-semibold text-sm text-gray-200">📍 Yendada &amp; Rushikonda</div>
+                    <div class="bg-brandGrey p-4 rounded-xl border border-gray-800 font-semibold text-sm text-gray-200">📍 Carshed &amp; PM Palem</div>
+                    <div class="bg-brandGrey p-4 rounded-xl border border-gray-800 font-semibold text-sm text-gray-200">📍 Madhurawada &amp; IT SEZ</div>
+                    <div class="bg-brandGrey p-4 rounded-xl border border-gray-800 font-semibold text-sm text-gray-200">📍 Kommadi &amp; Marikavalasa</div>
+                    <div class="bg-brandGrey p-4 rounded-xl border border-gray-800 font-semibold text-sm text-gray-200 sm:col-span-2">📍 Thimmapuram &amp; Beach Road (Tenneti Park to Bheemili)</div>
+                </div>
+            </div>
+            <div class="bg-brandGrey text-white p-8 rounded-3xl space-y-6 shadow-2xl border border-gray-800">
+                <h3 class="text-2xl font-bold">3 Simple Steps to Service</h3>
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-8 h-8 bg-brandOrange rounded-full flex items-center justify-center font-bold flex-shrink-0 text-white">1</div>
+                        <div>
+                            <h4 class="font-bold text-base">Book Your Slot</h4>
+                            <p class="text-gray-400 text-sm">Fill out the top booking form, call, or message us on WhatsApp.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-8 h-8 bg-brandOrange rounded-full flex items-center justify-center font-bold flex-shrink-0 text-white">2</div>
+                        <div>
+                            <h4 class="font-bold text-base">Doorstep or Pickup Service</h4>
+                            <p class="text-gray-400 text-sm">Our mechanic services your bike at your doorstep or picks it up safely.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-8 h-8 bg-brandOrange rounded-full flex items-center justify-center font-bold flex-shrink-0 text-white">3</div>
+                        <div>
+                            <h4 class="font-bold text-base">Inspect &amp; Ride</h4>
+                            <p class="text-gray-400 text-sm">Check the completed work, pay transparently, and ride with confidence.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-2">
+                    <a href="#booking" class="w-full inline-flex items-center justify-center bg-brandOrange hover:bg-orange-600 text-white font-bold py-3.5 px-6 rounded-xl text-sm transition shadow-md">
+                        ↑ Book Your Slot in the Form Above
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section (Google Maps Live Sync + Fallback Cards) -->
+    <section id="reviews" class="py-20 bg-brandDark border-t border-gray-800 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+                <div class="max-w-2xl">
+                    <span class="text-brandOrange font-bold text-sm tracking-wider uppercase">Google Maps Reviews</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-white">What Vizag Riders Say</h2>
+                    <p id="reviewsSummaryText" class="text-gray-400 text-sm sm:text-base mt-2">
+                        Real feedback from two-wheeler owners across Madhurawada, Rushikonda, Yendada, PM Palem &amp; Beach Road.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <div id="googleRatingBadge" class="bg-brandGrey border border-gray-800 px-4 py-2.5 rounded-xl text-sm font-bold text-white flex items-center space-x-2">
+                        <span class="text-amber-400">★★★★★</span>
+                        <span id="googleRatingScore">5.0</span>
+                        <span id="googleRatingCount" class="text-gray-400 font-normal text-xs">(Google Maps)</span>
+                    </div>
+                    <a id="leaveGoogleReviewLink"
+                       href="https://maps.app.goo.gl/utrphMxv4tQGgPv59"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="bg-brandOrange hover:bg-orange-600 text-white px-4 py-2.5 rounded-xl font-bold text-sm transition shadow-md flex items-center space-x-2">
+                        <span>⭐</span>
+                        <span>Review Us on Maps</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Dynamic Container Populated by Google Maps Reviews or Default Rider Reviews -->
+            <div class="flex items-center gap-2 sm:gap-4">
+                <button type="button"
+                        id="prevReviewsBtn"
+                        onclick="stepReviews(-1)"
+                        aria-label="Previous reviews"
+                        title="Previous review"
+                        class="bg-brandGrey hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed text-white w-10 h-10 sm:w-11 sm:h-11 rounded-full font-bold text-lg border border-gray-700 hover:border-brandOrange transition flex items-center justify-center flex-shrink-0 shadow-md">
+                    <span>←</span>
+                </button>
+
+                <div id="reviewsGrid" class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Default Review Card 1 -->
+                    <div class="bg-brandGrey rounded-2xl p-6 border border-gray-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-amber-400 text-sm tracking-wider">★★★★★</span>
+                                <span class="text-[11px] text-gray-400">Madhurawada</span>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                "Recently, I got my bike’s general servicing done through GearUp Moto, and they did a great job! The doorstep service is super convenient, professional, and hassle-free, saving me a lot of time. What I found especially interesting is that they provide digital invoices, which is a nice touch. Overall, a great experience. Highly recommended for anyone looking for quality two-wheeler service in Madhurawada and surrounding areas."
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-gray-800 flex items-center justify-between">
+                            <span class="font-bold text-white text-sm">Dev</span>
+                            <span class="text-[11px] text-brandOrange font-semibold">Google Maps</span>
+                        </div>
+                    </div>
+
+                    <!-- Default Review Card 2 -->
+                    <div class="bg-brandGrey rounded-2xl p-6 border border-gray-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-amber-400 text-sm tracking-wider">★★★★★</span>
+                                <span class="text-[11px] text-gray-400">Rushikonda</span>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                "Quick response for a brake and chain check before my Beach Road ride. Mechanic arrived on time and explained every part."
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-gray-800 flex items-center justify-between">
+                            <span class="font-bold text-white text-sm">Harsha Vardhan</span>
+                            <span class="text-[11px] text-brandOrange font-semibold">Google Maps</span>
+                        </div>
+                    </div>
+
+                    <!-- Default Review Card 3 -->
+                    <div class="bg-brandGrey rounded-2xl p-6 border border-gray-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-amber-400 text-sm tracking-wider">★★★★★</span>
+                                <span class="text-[11px] text-gray-400">Yendada</span>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                "Very convenient pickup and drop when my bike needed electrical attention. Transparent estimate and smooth handover."
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-gray-800 flex items-center justify-between">
+                            <span class="font-bold text-white text-sm">Srikanth Reddy</span>
+                            <span class="text-[11px] text-brandOrange font-semibold">Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button"
+                        id="nextReviewsBtn"
+                        onclick="stepReviews(1)"
+                        aria-label="Next reviews"
+                        title="Next review"
+                        class="bg-brandGrey hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed text-white w-10 h-10 sm:w-11 sm:h-11 rounded-full font-bold text-lg border border-gray-700 hover:border-brandOrange transition flex items-center justify-center flex-shrink-0 shadow-md">
+                    <span>→</span>
+                </button>
+            </div>
+
+            <!-- Review Counter Indicator -->
+            <div id="reviewsPaginationBar" class="mt-6 flex items-center justify-end">
+                <span id="reviewsPageIndicator" class="text-xs sm:text-sm text-gray-400 font-medium">
+                    Showing 1–3 of 11 reviews
+                </span>
+            </div>
+
+            <p id="reviewsStatusNote" class="hidden text-xs text-gray-500 mt-4 text-center"></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black text-white py-16 border-t border-gray-900 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <div class="flex items-center space-x-3">
+                    <img id="footerLogoImg"
+                         src="https://drive.google.com/thumbnail?id=1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw&sz=w400"
+                         onerror="this.onerror=null; this.src='https://placehold.co/100x100/FF6600/FFFFFF?text=GM';"
+                         alt="GearUp Moto Logo"
+                         class="w-12 h-12 object-contain rounded-full bg-white p-0.5 shadow-md">
+                    <div>
+                        <span class="text-2xl font-logo tracking-tight text-white">GearUp <span class="text-brandOrange">Moto</span></span>
+                        <p class="text-xs text-gray-400 italic">Two-Wheeler Service at Your Doorstep.</p>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm">
+                    North Visakhapatnam's premier doorstep two-wheeler service, repair, and maintenance studio. Professional mechanics at your convenience.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-lg font-bold">Quick Contact</h4>
+                <p class="text-gray-400 text-sm">📞 Helpline: <a href="tel:+916305221347" class="text-white font-bold hover:text-brandOrange">+91 6305221347</a></p>
+                <p class="text-gray-400 text-sm">💬 WhatsApp: <a href="https://wa.me/916305221347" target="_blank" rel="noopener noreferrer" class="text-white font-bold hover:text-brandOrange">+91 6305221347</a></p>
+                <p class="text-gray-400 text-sm">⏰ Hours: Monday – Sunday (6:00 AM – 8:00 PM)</p>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-lg font-bold">Instant Connect</h4>
+                <div class="flex space-x-3">
+                    <a href="tel:+916305221347" class="bg-gray-800 hover:bg-gray-700 text-white px-4 py-3 rounded-xl font-bold text-sm text-center flex-1 transition border border-gray-700">
+                        Call Now
+                    </a>
+                    <a href="https://wa.me/916305221347" target="_blank" rel="noopener noreferrer" class="bg-green-600 hover:bg-green-700 px-4 py-3 rounded-xl font-bold text-sm text-center flex-1 transition">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-900 mt-12 pt-8 text-center text-gray-500 text-sm">
+            © 2026 GearUp Moto. All rights reserved. Proudly serving North Visakhapatnam.
+        </div>
+    </footer>
+
+    <!-- JavaScript for Google Sheets, Logo Formatting, GPS Location Picker, & Quick Book Mode -->
+    <script>
+        // =========================================================================
+        // Configuration Constants
+        // =========================================================================
+        const LOGO_IMAGE_URL = "https://drive.google.com/file/d/1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw/view?usp=sharing";
+        const SERVICES_BANNER_IMAGE_URL = "https://drive.google.com/file/d/158-VnCcuCP2KC_VMa1b-IQv9MMuS_CU7/view?usp=sharing";
+        const GITHUB_LOCATION_PICKER_URL = "https://mwd-lab.github.io/getlocation/";
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzkqz8QFm4EKf5tt6Zn3-ZZXjFQwPpDFFWP9Xt5WBwNnw6MrQQL_anlDl16WX7bpuzo/exec";
+        // Optional Google Maps Places configuration for live customer reviews:
+        const GOOGLE_MAPS_API_KEY = "";
+        const GOOGLE_PLACE_ID = "";
+        const GOOGLE_MAPS_REVIEW_URL = "https://maps.app.goo.gl/utrphMxv4tQGgPv59";
+        // Local fallback cache key for same-browser slot locking if Apps Script GET is unavailable:
+        const BOOKED_SLOTS_STORAGE_KEY = "gearup_booked_slots_v1";
+
+        // Tracks popup window reference for postMessage GPS data
+        let locationPopupWindow = null;
+        // Stores original labels for time slot options so they can be restored across date changes
+        const TIME_SLOT_LABELS = new Map();
+        const DEFAULT_RIDER_REVIEWS = [
+            {
+                authorName: "Dev",
+                authorUri: "",
+                relativeTime: "Madhurawada",
+                rating: 5,
+                text: "Recently, I got my bike’s general servicing done through GearUp Moto, and they did a great job! The doorstep service is super convenient, professional, and hassle-free, saving me a lot of time. What I found especially interesting is that they provide digital invoices, which is a nice touch. Overall, a great experience. Highly recommended for anyone looking for quality two-wheeler service in Madhurawada and surrounding areas.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Harsha Vardhan",
+                authorUri: "",
+                relativeTime: "Rushikonda",
+                rating: 5,
+                text: "Quick response for a brake and chain check before my Beach Road ride. Mechanic arrived on time and explained every part.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Srikanth Reddy",
+                authorUri: "",
+                relativeTime: "Yendada",
+                rating: 5,
+                text: "Very convenient pickup and drop when my bike needed electrical attention. Transparent estimate and smooth handover.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Praveen Teja",
+                authorUri: "",
+                relativeTime: "PM Palem",
+                rating: 5,
+                text: "My Unicorn had a starting issue early in the morning. They checked the battery and wiring properly and got it running smoothly.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Divya Sai",
+                authorUri: "",
+                relativeTime: "Madhurawada",
+                rating: 5,
+                text: "Booked a regular oil change and brake service for my Jupiter. Felt really comfortable getting it done right at my doorstep.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Karthikeya Naidu",
+                authorUri: "",
+                relativeTime: "Kommadi",
+                rating: 5,
+                text: "No pushy upselling at all. They showed me what actually needed replacement and kept the bill right around what was discussed.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Ramesh Babu",
+                authorUri: "",
+                relativeTime: "Carshed",
+                rating: 5,
+                text: "Needed a puncture fixed and chain adjusted before heading to work. Took hardly any time and the riding feel improved right away.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Ananya Rao",
+                authorUri: "",
+                relativeTime: "Marikavalasa",
+                rating: 5,
+                text: "Super helpful when I couldn't take time off office for service. Picked up my scooter in the morning and dropped it back neatly.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Vamsi Krishna",
+                authorUri: "",
+                relativeTime: "Beach Road",
+                rating: 5,
+                text: "Engine feels much quieter after the general service and filter clean. Honest mechanic and straightforward communication.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Sandeep Varma",
+                authorUri: "",
+                relativeTime: "Thimmapuram",
+                rating: 5,
+                text: "Called for a clutch and accelerator cable check. Arrived on schedule, did neat work, and didn't overcharge.",
+                badge: "Google Maps"
+            },
+            {
+                authorName: "Nikhil Chowdary",
+                authorUri: "",
+                relativeTime: "Yendada",
+                rating: 5,
+                text: "Reliable option for routine two-wheeler upkeep around here. Saves the trouble of waiting in crowded service centers.",
+                badge: "Google Maps"
+            }
+        ];
+
+        // State for active reviews list and carousel start index
+        let activeReviewsList = DEFAULT_RIDER_REVIEWS.slice();
+        let reviewStartIndex = 0;
+
+        /**
+         * Converts a Google Drive share/view URL into a direct thumbnail image URL.
+         * @param {string} url - Google Drive link or direct image URL.
+         * @returns {string|null} Formatted image URL or null if unconfigured.
+         */
+        function formatGoogleDriveImageUrl(url) {
+            if (!url || typeof url !== 'string' || url.startsWith("PASTE_YOUR_")) return null;
+            const fileIdMatch = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+            if (fileIdMatch && fileIdMatch[1]) {
+                return `https://drive.google.com/thumbnail?id=${fileIdMatch[1]}&sz=w1600`;
+            }
+            return url;
+        }
+
+        /**
+         * Returns today's local date formatted as YYYY-MM-DD for HTML date inputs.
+         * @returns {string} Today's date in YYYY-MM-DD format.
+         */
+        function getTodayDateString() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            return `${year}-${month}-${day}`;
+        }
+
+        /**
+         * Safely triggers the native browser date picker when supported.
+         * @param {HTMLInputElement} inputEl - Date input element.
+         */
+        function openDatePickerSafely(inputEl) {
+            try {
+                if (inputEl && !inputEl.disabled && typeof inputEl.showPicker === 'function') {
+                    inputEl.showPicker();
+                }
+            } catch (_) {
+                // Ignore if browser blocks programmatic picker opening
+            }
+        }
+
+        /**
+         * Enables or disables date and time slot controls when Emergency Breakdown is chosen.
+         */
+        function toggleTimeSlot() {
+            const serviceTypeEl = document.getElementById('serviceType');
+            const dateInputEl = document.getElementById('serviceDate');
+            const timeSlotEl = document.getElementById('timeSlot');
+            const emergencyNoteEl = document.getElementById('emergencySlotNote');
+
+            if (!serviceTypeEl || !dateInputEl || !timeSlotEl) return;
+
+            const isEmergency = serviceTypeEl.value === 'Emergency Repair / Breakdown';
+            dateInputEl.disabled = isEmergency;
+            dateInputEl.required = !isEmergency;
+            timeSlotEl.disabled = isEmergency;
+            timeSlotEl.required = !isEmergency;
+
+            if (emergencyNoteEl) {
+                emergencyNoteEl.classList.toggle('hidden', !isEmergency);
+            }
+
+            if (!isEmergency && dateInputEl.value) {
+                refreshBookedSlotsForDate(dateInputEl.value);
+            }
+        }
+
+        /**
+         * Reads locally cached booked slots for a given YYYY-MM-DD date.
+         * @param {string} dateStr - Date in YYYY-MM-DD format.
+         * @returns {string[]} Array of slot values.
+         */
+        function getLocalBookedSlots(dateStr) {
+            try {
+                const raw = localStorage.getItem(BOOKED_SLOTS_STORAGE_KEY);
+                const parsed = raw ? JSON.parse(raw) : {};
+                return Array.isArray(parsed[dateStr]) ? parsed[dateStr] : [];
+            } catch (_) {
+                return [];
+            }
+        }
+
+        /**
+         * Persists a newly booked slot in localStorage as a fallback lock.
+         * @param {string} dateStr - Date in YYYY-MM-DD format.
+         * @param {string} slotValue - Selected time slot value.
+         */
+        function saveLocalBookedSlot(dateStr, slotValue) {
+            if (!dateStr || !slotValue) return;
+            try {
+                const raw = localStorage.getItem(BOOKED_SLOTS_STORAGE_KEY);
+                const parsed = raw ? JSON.parse(raw) : {};
+                const existing = Array.isArray(parsed[dateStr]) ? parsed[dateStr] : [];
+                if (!existing.includes(slotValue)) {
+                    existing.push(slotValue);
+                }
+                parsed[dateStr] = existing;
+                localStorage.setItem(BOOKED_SLOTS_STORAGE_KEY, JSON.stringify(parsed));
+            } catch (_) {
+                // Ignore storage quota or privacy mode errors
+            }
+        }
+
+        /**
+         * Applies disabled/grayed-out styling to slots already booked on the selected date.
+         * @param {string[]} bookedSlots - Slot values to disable.
+         */
+        function applyBookedSlotsToSelect(bookedSlots) {
+            const timeSlotEl = document.getElementById('timeSlot');
+            if (!timeSlotEl) return;
+
+            const bookedSet = new Set((bookedSlots || []).map((s) => String(s).trim()));
+            let firstAvailableValue = '';
+
+            Array.from(timeSlotEl.options).forEach((optionEl) => {
+                if (!TIME_SLOT_LABELS.has(optionEl.value)) {
+                    TIME_SLOT_LABELS.set(optionEl.value, optionEl.textContent);
+                }
+                const baseLabel = TIME_SLOT_LABELS.get(optionEl.value);
+                const isBooked = bookedSet.has(optionEl.value);
+
+                optionEl.disabled = isBooked;
+                optionEl.textContent = isBooked ? `${baseLabel} (Booked)` : baseLabel;
+                optionEl.className = isBooked ? 'text-gray-500 bg-gray-900' : 'text-white bg-brandDark';
+
+                if (!isBooked && !firstAvailableValue) {
+                    firstAvailableValue = optionEl.value;
+                }
+            });
+
+            if (timeSlotEl.selectedOptions[0]?.disabled) {
+                timeSlotEl.value = firstAvailableValue;
+            }
+        }
+
+        /**
+         * Fetches booked slots for a date from Google Apps Script (with local fallback).
+         * Expected Apps Script doGet JSON: { "bookedSlots": ["09:00 AM - 10:00 AM"] }
+         * @param {string} dateStr - Date in YYYY-MM-DD format.
+         */
+        async function refreshBookedSlotsForDate(dateStr) {
+            if (!dateStr) return;
+
+            const localSlots = getLocalBookedSlots(dateStr);
+            applyBookedSlotsToSelect(localSlots);
+
+            if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL.startsWith("PASTE_YOUR_")) {
+                return;
+            }
+
+            try {
+                const url = `${GOOGLE_SCRIPT_URL}?action=bookedSlots&date=${encodeURIComponent(dateStr)}`;
+                const response = await fetch(url, { method: 'GET' });
+                if (!response.ok) return;
+
+                const data = await response.json();
+                const remoteSlots = Array.isArray(data?.bookedSlots) ? data.bookedSlots : [];
+                const merged = Array.from(new Set([...localSlots, ...remoteSlots]));
+                applyBookedSlotsToSelect(merged);
+            } catch (_) {
+                // Keep local fallback slots if Apps Script doGet isn't enabled yet
+            }
+        }
+
+        /**
+         * Opens the external GPS location picker window and listens for coordinates via postMessage.
+         */
+        function openGitHubLocationPicker() {
+            const addressEl = document.getElementById('address');
+            try {
+                if (GITHUB_LOCATION_PICKER_URL) {
+                    locationPopupWindow = window.open(
+                        GITHUB_LOCATION_PICKER_URL,
+                        'GearUpLocationPicker',
+                        'width=520,height=680,scrollbars=yes,resizable=yes'
+                    );
+                }
+                // Fallback to browser GPS if popup blockers block the external map picker
+                if (!locationPopupWindow && navigator.geolocation) {
+                    navigator.geolocation.getCurrentPosition(
+                        (pos) => {
+                            const { latitude, longitude } = pos.coords;
+                            if (addressEl) {
+                                addressEl.value = `GPS: ${latitude.toFixed(6)}, ${longitude.toFixed(6)} (https://maps.google.com/?q=${latitude},${longitude})`;
+                                addressEl.dispatchEvent(new Event('input', { bubbles: true }));
+                            }
+                        },
+                        (err) => {
+                            console.warn("Geolocation fallback failed:", err);
+                        },
+                        { enableHighAccuracy: true, timeout: 10000 }
+                    );
+                }
+            } catch (err) {
+                console.error("Failed to open location picker:", err);
+            }
+        }
+
+        /**
+         * Listens for location strings sent back from the GPS picker popup.
+         */
+        window.addEventListener('message', (event) => {
+            const addressEl = document.getElementById('address');
+            if (!addressEl || !event || typeof event.data === 'undefined') return;
+
+            let detectedText = '';
+            if (typeof event.data === 'string' && event.data.trim()) {
+                detectedText = event.data.trim();
+            } else if (typeof event.data === 'object' && event.data !== null) {
+                detectedText = event.data.address || event.data.location || event.data.mapsUrl || '';
+                if (!detectedText && typeof event.data.lat !== 'undefined' && typeof event.data.lng !== 'undefined') {
+                    detectedText = `Lat: ${event.data.lat}, Lng: ${event.data.lng} (https://maps.google.com/?q=${event.data.lat},${event.data.lng})`;
+                }
+            }
+
+            if (detectedText) {
+                addressEl.value = detectedText;
+                addressEl.dispatchEvent(new Event('input', { bubbles: true }));
+            }
+        });
+
+        /**
+         * Toggles quick-booking mode (?book=1) visibility for secondary sections.
+         * @param {boolean} enabled - Whether quick-book mode is active.
+         */
+        function setQuickBookMode(enabled) {
+            const hiddenSectionIds = ['bannerShowcase', 'trustBadges', 'services', 'why-us', 'reviews', 'contact'];
+            hiddenSectionIds.forEach((id) => {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.classList.toggle('hidden', Boolean(enabled));
+                }
+            });
+            const fullSiteLinkEl = document.getElementById('quickBookFullSiteLink');
+            if (fullSiteLinkEl) {
+                fullSiteLinkEl.classList.toggle('hidden', !enabled);
+            }
+        }
+
+        /**
+         * Exits quick-booking mode and restores full site sections.
+         * @param {Event} event - Click event.
+         */
+        function exitQuickBookMode(event) {
+            if (event) event.preventDefault();
+            setQuickBookMode(false);
+            try {
+                const cleanUrl = `${window.location.pathname}${window.location.hash || ''}`;
+                window.history.replaceState({}, '', cleanUrl);
+            } catch (_) {
+                // Ignore history errors in restricted frames
+            }
+        }
+
+        /**
+         * Submits booking form data to the configured Google Apps Script endpoint.
+         * @param {Event} event - Form submit event.
+         */
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            const formEl = document.getElementById('bookingForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const successBox = document.getElementById('success-box');
+            const errorBox = document.getElementById('error-box');
+
+            if (!formEl) return;
+
+            if (successBox) successBox.classList.add('hidden');
+            if (errorBox) errorBox.classList.add('hidden');
+
+            const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<span>⏳ Submitting Request...</span>';
+            }
+
+            try {
+                const formData = new FormData(formEl);
+                const payload = Object.fromEntries(formData.entries());
+                payload.serviceDate = payload.serviceDate || (payload.serviceType === 'Emergency Repair / Breakdown' ? 'Emergency / Immediate' : '');
+                payload.submittedAt = new Date().toISOString();
+
+                if (GOOGLE_SCRIPT_URL && !GOOGLE_SCRIPT_URL.startsWith("PASTE_YOUR_")) {
+                    await fetch(GOOGLE_SCRIPT_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                }
+
+                if (successBox) successBox.classList.remove('hidden');
+                if (payload.serviceType !== 'Emergency Repair / Breakdown' && payload.serviceDate && payload.timeSlot) {
+                    saveLocalBookedSlot(payload.serviceDate, payload.timeSlot);
+                }
+                formEl.reset();
+
+                const dateInput = document.getElementById('serviceDate');
+                if (dateInput) {
+                    const todayStr = getTodayDateString();
+                    dateInput.min = todayStr;
+                    dateInput.value = todayStr;
+                }
+                toggleTimeSlot();
+                await refreshBookedSlotsForDate(dateInput?.value || getTodayDateString());
+            } catch (err) {
+                console.error("Booking submission error:", err);
+                if (errorBox) errorBox.classList.remove('hidden');
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnHtml || '<span>🚀 Submit Booking Request</span>';
+                }
+            }
+        }
+
+        /**
+         * Escapes HTML special characters to safely inject dynamic review content.
+         * @param {string} str - Raw text value.
+         * @returns {string} HTML-safe string.
+         */
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        /**
+         * Renders live Google Maps reviews into #reviewsGrid and updates rating summary.
+         * @param {Object} place - Google Places Place object containing rating and reviews.
+         */
+        function renderGoogleMapReviews(place) {
+            try {
+                const gridEl = document.getElementById('reviewsGrid');
+                const scoreEl = document.getElementById('googleRatingScore');
+                const countEl = document.getElementById('googleRatingCount');
+                const statusNoteEl = document.getElementById('reviewsStatusNote');
+                const reviewLinkEl = document.getElementById('leaveGoogleReviewLink');
+
+                if (!gridEl) return;
+
+                if (typeof place.rating === 'number' && scoreEl) {
+                    scoreEl.textContent = place.rating.toFixed(1);
+                }
+                if (typeof place.userRatingCount === 'number' && countEl) {
+                    countEl.textContent = `(${place.userRatingCount} Google reviews)`;
+                }
+                if (reviewLinkEl) {
+                    reviewLinkEl.href = GOOGLE_MAPS_REVIEW_URL || place.googleMapsURI || reviewLinkEl.href;
+                }
+
+                const reviews = Array.isArray(place.reviews) ? place.reviews.slice(0, 6) : [];
+                if (!reviews.length) {
+                    if (statusNoteEl) {
+                        statusNoteEl.textContent = "Connected to Google Maps — no reviews published on the listing yet.";
+                    }
+                    return;
+                }
+
+                gridEl.innerHTML = reviews.map((rev) => {
+                    const ratingNum = Math.max(1, Math.min(5, Number(rev.rating) || 5));
+                    const stars = '★'.repeat(ratingNum) + '☆'.repeat(5 - ratingNum);
+                    const authorName = rev.authorAttribution?.displayName || 'Google Reviewer';
+                    const authorUri = rev.authorAttribution?.uri || '';
+                    const relativeTime = rev.relativePublishTimeDescription || '';
+                    const textContent = rev.text?.text || rev.originalText?.text || 'Rated on Google Maps.';
+
+                    const authorHtml = authorUri
+                        ? `<a href="${escapeHtml(authorUri)}" target="_blank" rel="noopener noreferrer" class="font-bold text-white hover:text-brandOrange text-sm transition">${escapeHtml(authorName)}</a>`
+                        : `<span class="font-bold text-white text-sm">${escapeHtml(authorName)}</span>`;
+
+                    return `
+                        <div class="bg-brandGrey rounded-2xl p-6 border border-gray-800 shadow-lg flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-amber-400 text-sm tracking-wider">${stars}</span>
+                                    <span class="text-[11px] text-gray-400">${escapeHtml(relativeTime)}</span>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed mb-5">"${escapeHtml(textContent)}"</p>
+                            </div>
+                            <div class="pt-3 border-t border-gray-800 flex items-center justify-between">
+                                ${authorHtml}
+                                <span class="text-[11px] text-brandOrange font-semibold">Google Maps</span>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                if (statusNoteEl) {
+                    statusNoteEl.textContent = "Showing latest reviews fetched from Google Maps.";
+                }
+            } catch (err) {
+                console.error("Failed to render Google Maps reviews:", err);
+            }
+        }
+
+        /**
+         * Loads the Google Maps JavaScript API dynamically and fetches place reviews when configured.
+         */
+        async function initGoogleMapsReviews() {
+            const hasKey = GOOGLE_MAPS_API_KEY && !GOOGLE_MAPS_API_KEY.startsWith("PASTE_YOUR_");
+            const hasPlaceId = GOOGLE_PLACE_ID && !GOOGLE_PLACE_ID.startsWith("PASTE_YOUR_");
+
+            if (!hasKey || !hasPlaceId) {
+                return;
+            }
+
+            try {
+                if (!window.google || !window.google.maps || !window.google.maps.importLibrary) {
+                    await new Promise((resolve, reject) => {
+                        const existingScript = document.getElementById('googleMapsPlacesScript');
+                        if (existingScript) {
+                            existingScript.addEventListener('load', resolve);
+                            existingScript.addEventListener('error', reject);
+                            return;
+                        }
+                        const script = document.createElement('script');
+                        script.id = 'googleMapsPlacesScript';
+                        script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(GOOGLE_MAPS_API_KEY)}&v=weekly`;
+                        script.async = true;
+                        script.defer = true;
+                        script.onload = resolve;
+                        script.onerror = () => reject(new Error("Google Maps script failed to load"));
+                        document.head.appendChild(script);
+                    });
+                }
+
+                const { Place } = await window.google.maps.importLibrary("places");
+                const place = new Place({ id: GOOGLE_PLACE_ID });
+                await place.fetchFields({
+                    fields: ['displayName', 'rating', 'userRatingCount', 'reviews', 'googleMapsURI']
+                });
+
+                renderGoogleMapReviews(place);
+            } catch (err) {
+                console.warn("Google Maps reviews could not be loaded; keeping fallback cards:", err);
+                const statusNoteEl = document.getElementById('reviewsStatusNote');
+                if (statusNoteEl) {
+                    statusNoteEl.textContent = "Unable to load live Google Maps reviews right now; displaying sample cards.";
+                }
+            }
+        }
+
+        /**
+         * Renders the current slice of up to 3 review cards and updates Prev/Next arrow controls.
+         */
+        function renderReviewCarouselPage() {
+            const gridEl = document.getElementById('reviewsGrid');
+            const indicatorEl = document.getElementById('reviewsPageIndicator');
+            const prevBtn = document.getElementById('prevReviewsBtn');
+            const nextBtn = document.getElementById('nextReviewsBtn');
+            const paginationBar = document.getElementById('reviewsPaginationBar');
+
+            if (!gridEl) return;
+
+            const total = activeReviewsList.length;
+            if (!total) {
+                if (paginationBar) paginationBar.classList.add('hidden');
+                return;
+            }
+
+            if (paginationBar) paginationBar.classList.remove('hidden');
+
+            const pageSize = 3;
+            const maxStart = Math.max(0, total - pageSize);
+            if (reviewStartIndex > maxStart) {
+                reviewStartIndex = maxStart;
+            }
+            if (reviewStartIndex < 0) {
+                reviewStartIndex = 0;
+            }
+
+            const slice = activeReviewsList.slice(reviewStartIndex, reviewStartIndex + pageSize);
+
+            gridEl.innerHTML = slice.map((rev) => {
+                const ratingNum = Math.max(1, Math.min(5, Number(rev.rating) || 5));
+                const stars = '★'.repeat(ratingNum) + '☆'.repeat(5 - ratingNum);
+                const authorName = rev.authorName || 'Google Reviewer';
+                const authorUri = rev.authorUri || '';
+                const relativeTime = rev.relativeTime || '';
+                const textContent = rev.text || 'Rated on Google Maps.';
+                const badgeText = rev.badge || 'Google Maps';
+
+                const authorHtml = authorUri
+                    ? `<a href="${escapeHtml(authorUri)}" target="_blank" rel="noopener noreferrer" class="font-bold text-white hover:text-brandOrange text-sm transition">${escapeHtml(authorName)}</a>`
+                    : `<span class="font-bold text-white text-sm">${escapeHtml(authorName)}</span>`;
+
+                return `
+                    <div class="bg-brandGrey rounded-2xl p-6 border border-gray-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-amber-400 text-sm tracking-wider">${stars}</span>
+                                <span class="text-[11px] text-gray-400">${escapeHtml(relativeTime)}</span>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">"${escapeHtml(textContent)}"</p>
+                        </div>
+                        <div class="pt-3 border-t border-gray-800 flex items-center justify-between">
+                            ${authorHtml}
+                            <span class="text-[11px] text-brandOrange font-semibold">${escapeHtml(badgeText)}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const startDisplay = reviewStartIndex + 1;
+            const endDisplay = Math.min(total, reviewStartIndex + slice.length);
+            if (indicatorEl) {
+                indicatorEl.textContent = `Showing ${startDisplay}–${endDisplay} of ${total} reviews`;
+            }
+
+            if (prevBtn) {
+                prevBtn.disabled = reviewStartIndex <= 0;
+            }
+            if (nextBtn) {
+                nextBtn.disabled = reviewStartIndex + pageSize >= total;
+            }
+        }
+
+        /**
+         * Moves the review window forward or backward by 1 review card.
+         * @param {number} delta - Step offset (-1 for previous, +1 for next).
+         */
+        function stepReviews(delta) {
+            const pageSize = 3;
+            const maxStart = Math.max(0, activeReviewsList.length - pageSize);
+            reviewStartIndex = Math.max(0, Math.min(maxStart, reviewStartIndex + delta));
+            renderReviewCarouselPage();
+        }
+
+        /**
+         * Renders live Google Maps reviews into #reviewsGrid and updates rating summary.
+         * @param {Object} place - Google Places Place object containing rating and reviews.
+         */
+        function renderGoogleMapReviews(place) {
+            try {
+                const gridEl = document.getElementById('reviewsGrid');
+                const scoreEl = document.getElementById('googleRatingScore');
+                const countEl = document.getElementById('googleRatingCount');
+                const statusNoteEl = document.getElementById('reviewsStatusNote');
+                const reviewLinkEl = document.getElementById('leaveGoogleReviewLink');
+
+                if (!gridEl) return;
+
+                if (typeof place.rating === 'number' && scoreEl) {
+                    scoreEl.textContent = place.rating.toFixed(1);
+                }
+                if (typeof place.userRatingCount === 'number' && countEl) {
+                    countEl.textContent = `(${place.userRatingCount} Google reviews)`;
+                }
+                if (reviewLinkEl) {
+                    reviewLinkEl.href = GOOGLE_MAPS_REVIEW_URL || place.googleMapsURI || reviewLinkEl.href;
+                }
+
+                const reviews = Array.isArray(place.reviews) ? place.reviews : [];
+                if (!reviews.length) {
+                    if (statusNoteEl) {
+                        statusNoteEl.textContent = "Connected to Google Maps — no reviews published on the listing yet.";
+                        statusNoteEl.classList.remove('hidden');
+                    }
+                    return;
+                }
+
+                activeReviewsList = reviews.map((rev) => ({
+                    authorName: rev.authorAttribution?.displayName || 'Google Reviewer',
+                    authorUri: rev.authorAttribution?.uri || '',
+                    relativeTime: rev.relativePublishTimeDescription || '',
+                    rating: Number(rev.rating) || 5,
+                    text: rev.text?.text || rev.originalText?.text || 'Rated on Google Maps.',
+                    badge: 'Google Maps'
+                }));
+                reviewStartIndex = 0;
+                renderReviewCarouselPage();
+
+                if (statusNoteEl) {
+                    statusNoteEl.textContent = "Showing latest reviews fetched from Google Maps.";
+                    statusNoteEl.classList.remove('hidden');
+                }
+            } catch (err) {
+                console.error("Failed to render Google Maps reviews:", err);
+            }
+        }
+
+        /**
+         * Loads the Google Maps JavaScript API dynamically and fetches place reviews when configured.
+         */
+        async function initGoogleMapsReviews() {
+            const hasKey = GOOGLE_MAPS_API_KEY && !GOOGLE_MAPS_API_KEY.startsWith("PASTE_YOUR_");
+            const hasPlaceId = GOOGLE_PLACE_ID && !GOOGLE_PLACE_ID.startsWith("PASTE_YOUR_");
+
+            if (!hasKey || !hasPlaceId) {
+                return;
+            }
+
+            try {
+                if (!window.google || !window.google.maps || !window.google.maps.importLibrary) {
+                    await new Promise((resolve, reject) => {
+                        const existingScript = document.getElementById('googleMapsPlacesScript');
+                        if (existingScript) {
+                            existingScript.addEventListener('load', resolve);
+                            existingScript.addEventListener('error', reject);
+                            return;
+                        }
+                        const script = document.createElement('script');
+                        script.id = 'googleMapsPlacesScript';
+                        script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(GOOGLE_MAPS_API_KEY)}&v=weekly`;
+                        script.async = true;
+                        script.defer = true;
+                        script.onload = resolve;
+                        script.onerror = () => reject(new Error("Google Maps script failed to load"));
+                        document.head.appendChild(script);
+                    });
+                }
+
+                const { Place } = await window.google.maps.importLibrary("places");
+                const place = new Place({ id: GOOGLE_PLACE_ID });
+                await place.fetchFields({
+                    fields: ['displayName', 'rating', 'userRatingCount', 'reviews', 'googleMapsURI']
+                });
+
+                renderGoogleMapReviews(place);
+            } catch (err) {
+                console.warn("Google Maps reviews could not be loaded; keeping default cards:", err);
+                const statusNoteEl = document.getElementById('reviewsStatusNote');
+                if (statusNoteEl) {
+                    statusNoteEl.textContent = "Unable to load live Google Maps reviews right now; displaying rider reviews.";
+                    statusNoteEl.classList.remove('hidden');
+                }
+            }
+        }
+
+        /**
+         * Initializes images, minimum service date, time slot state, reviews, and query params.
+         */
+        window.addEventListener('DOMContentLoaded', () => {
+            try {
+                const directLogoUrl = formatGoogleDriveImageUrl(LOGO_IMAGE_URL);
+                if (directLogoUrl) {
+                    ['headerLogoImg', 'bookingLogoImg', 'footerLogoImg'].forEach((id) => {
+                        const imgEl = document.getElementById(id);
+                        if (imgEl) {
+                            imgEl.src = directLogoUrl;
+                        }
+                    });
+                }
+
+                const directBannerUrl = formatGoogleDriveImageUrl(SERVICES_BANNER_IMAGE_URL);
+                const bannerImgEl = document.getElementById('servicesBannerImg');
+                if (directBannerUrl && bannerImgEl) {
+                    bannerImgEl.src = directBannerUrl;
+                }
+
+                const dateInput = document.getElementById('serviceDate');
+                const todayStr = getTodayDateString();
+                if (dateInput) {
+                    dateInput.min = todayStr;
+                    dateInput.value = todayStr;
+                    dateInput.addEventListener('change', () => {
+                        refreshBookedSlotsForDate(dateInput.value);
+                    });
+                }
+
+                toggleTimeSlot();
+                refreshBookedSlotsForDate(todayStr);
+                renderReviewCarouselPage();
+
+                const urlParams = new URLSearchParams(window.location.search);
+                if (urlParams.get('book') === '1') {
+                    setQuickBookMode(true);
+                }
+
+                initGoogleMapsReviews();
+            } catch (err) {
+                console.error("Initialization error:", err);
+            }
+        });
+    </script>
+</body>
+</html>
