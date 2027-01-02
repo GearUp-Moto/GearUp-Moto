@@ -230,7 +230,7 @@ const width = 600;
 const height = 700;
 const left = (window.screen.width - width) / 2;
 const top = (window.screen.height - height) / 2;
-window.open(GITHUB_LOCATION_PICKER_URL, 'GearUpGPSExtractor', width=${width},height= {top},left=${left},resizable=yes,scrollbars=yes`);
+function openGitHubLocationPicker() {   const width = 600;   const height = 700;   const left = (window.screen.width - width) / 2;   const top = (window.screen.height - height) / 2;   window.open(     GITHUB_LOCATION_PICKER_URL,     'GearUpGPSExtractor',     `width=${width},height=${height},top=${top},left=${left},resizable=yes,scrollbars=yes`   ); }
 }
 
 // Listen for message from GitHub location picker popup
