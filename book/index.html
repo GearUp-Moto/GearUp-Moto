@@ -1,331 +1,335 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth bg-brandDark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Quick Service Booking | GearUp Moto Vizag</title>
-<!-- Tailwind CSS CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = {
-theme: {
-extend: {
-colors: {
-brandOrange: '#FF6600',
-brandDark: '#121212',
-brandGrey: '#1E1E1E',
-}
-}
-}
-}
-</script>
-<!-- Google Fonts Inter & Exo 2 (Sporty Italic Bold to match Logo) -->
-<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*, *::before, ::after {
-box-sizing: border-box;
-}
-html, body {
-font-family: 'Inter', sans-serif;
-background-color: #121212 !important;
-color: #E5E7EB;
-margin: 0;
-padding: 0;
-width: 100%;
-max-width: 100%;
-overflow-x: hidden;
-}
-.font-logo { font-family: 'Exo 2', sans-serif; font-style: italic; font-weight: 900; }
-input[type="date"]::-webkit-calendar-picker-indicator {
-filter: invert(1);
-cursor: pointer;
-}
-/ Prevent long select options and date inputs from overflowing mobile screens */
-select, input, textarea {
-max-width: 100%;
-min-width: 0;
-}
-select {
-text-overflow: ellipsis;
-white-space: nowrap;
-overflow: hidden;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Quick Service Booking | GearUp Moto Vizag</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandOrange: '#FF6600',
+            brandDark: '#121212',
+            brandGrey: '#1E1E1E',
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Google Fonts Inter & Exo 2 (Sporty Italic Bold to match Logo) -->
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      font-family: 'Inter', sans-serif;
+      background-color: #121212 !important;
+      color: #E5E7EB;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+    .font-logo { font-family: 'Exo 2', sans-serif; font-style: italic; font-weight: 900; }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(1);
+      cursor: pointer;
+    }
+    /* Prevent long select options and date inputs from overflowing mobile screens */
+    select, input, textarea {
+      max-width: 100%;
+      min-width: 0;
+    }
+    select {
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+  </style>
 </head>
 <body class="bg-brandDark text-gray-100 antialiased selection:bg-brandOrange selection:text-white w-full">
 
-<!-- Standalone Fast Direct Booking Section -->
-<section id="booking" class="py-3 sm:py-10 bg-brandDark w-full">
-<div class="max-w-3xl mx-auto px-2.5 sm:px-6 lg:px-8 w-full">
-<div class="bg-brandGrey rounded-2xl sm:rounded-3xl p-4 sm:p-10 shadow-2xl border border-gray-800 w-full">
-<div class="text-center mb-6 sm:mb-8">
-<!-- Brand Logo & Name Header -->
-<div class="inline-flex items-center justify-center space-x-2.5 sm:space-x-3 mb-3 sm:mb-4 text-left max-w-full">
-<img id="bookingLogoImg" src="https://drive.google.com/thumbnail?id=1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw&sz=w400" onerror="this.onerror=null; this.src='https://placehold.co/120x120/FF6600/FFFFFF?text=GM';" alt="GearUp Moto Logo" class="w-11 h-11 sm:w-14 sm:h-14 shrink-0 object-contain rounded-full shadow-md bg-white p-0.5 border border-gray-700">
-<div class="min-w-0">
-<span class="text-xl sm:text-3xl font-logo tracking-tight text-white block leading-none">GearUp <span class="text-brandOrange">Moto</span></span>
-<p class="text-[11px] sm:text-xs text-gray-400 font-semibold italic tracking-wide mt-0.5">Two-Wheeler Service at Your Doorstep.</p>
-</div>
-</div>
-<span class="block text-brandOrange font-bold text-xs sm:text-sm uppercase tracking-wider">Fast Direct Booking</span>
-<h2 class="text-2xl sm:text-3xl font-extrabold mt-1.5 sm:mt-2 text-white leading-tight">Book Your Service in 1 Minute</h2>
-<p class="text-gray-400 text-xs sm:text-sm mt-1">Fill in your details and select your service location in North Vizag.</p>
-</div>
+  <!-- Standalone Fast Direct Booking Section -->
+  <section id="booking" class="py-3 sm:py-10 bg-brandDark w-full">
+    <div class="max-w-3xl mx-auto px-2.5 sm:px-6 lg:px-8 w-full">
+      <div class="bg-brandGrey rounded-2xl sm:rounded-3xl p-4 sm:p-10 shadow-2xl border border-gray-800 w-full">
+        <div class="text-center mb-6 sm:mb-8">
+          <!-- Brand Logo & Name Header -->
+          <div class="inline-flex items-center justify-center space-x-2.5 sm:space-x-3 mb-3 sm:mb-4 text-left max-w-full">
+            <img id="bookingLogoImg" src="https://drive.google.com/thumbnail?id=1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw&sz=w400" onerror="this.onerror=null; this.src='https://placehold.co/120x120/FF6600/FFFFFF?text=GM';" alt="GearUp Moto Logo" class="w-11 h-11 sm:w-14 sm:h-14 shrink-0 object-contain rounded-full shadow-md bg-white p-0.5 border border-gray-700">
+            <div class="min-w-0">
+              <span class="text-xl sm:text-3xl font-logo tracking-tight text-white block leading-none">GearUp <span class="text-brandOrange">Moto</span></span>
+              <p class="text-[11px] sm:text-xs text-gray-400 font-semibold italic tracking-wide mt-0.5">Two-Wheeler Service at Your Doorstep.</p>
+            </div>
+          </div>
+          <span class="block text-brandOrange font-bold text-xs sm:text-sm uppercase tracking-wider">Fast Direct Booking</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1.5 sm:mt-2 text-white leading-tight">Book Your Service in 1 Minute</h2>
+          <p class="text-gray-400 text-xs sm:text-sm mt-1">Fill in your details and select your service location in North Vizag.</p>
+        </div>
 
-<!-- Integrated Booking Form -->
-<form id="bookingForm" onsubmit="handleFormSubmit(event)" class="space-y-4 sm:space-y-6 w-full">
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-<div class="min-w-0">
-<label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Full Name *</label>
-<input type="text" id="fullName" name="fullName" required placeholder="Enter your name" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
-</div>
-<div class="min-w-0">
-<label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Phone Number *</label>
-<input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="10-digit mobile number" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
-</div>
-</div>
+        <!-- Integrated Booking Form -->
+        <form id="bookingForm" onsubmit="handleFormSubmit(event)" class="space-y-4 sm:space-y-6 w-full">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div class="min-w-0">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" required placeholder="Enter your name" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+            </div>
+            <div class="min-w-0">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Phone Number *</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="10-digit mobile number" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+            </div>
+          </div>
 
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-<div class="min-w-0">
-<label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Vehicle Model & Number *</label>
-<input type="text" id="vehicleModel" name="vehicleModel" required placeholder="e.g., Honda Activa - AP31XX1234" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
-</div>
-<div class="min-w-0">
-<label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Service Type *</label>
-<select id="serviceType" name="serviceType" onchange="toggleTimeSlot()" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
-<option value="Doorstep Service (At Home/Office)">Doorstep Service (At Home/Office)</option>
-<option value="Pick-up & Drop Service">Pick-up & Drop Service</option>
-<option value="Emergency Repair / Breakdown">Emergency Repair / Breakdown</option>
-</select>
-</div>
-</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div class="min-w-0">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Vehicle Model &amp; Number *</label>
+              <input type="text" id="vehicleModel" name="vehicleModel" required placeholder="e.g., Honda Activa - AP31XX1234" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+            </div>
+            <div class="min-w-0">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Service Type *</label>
+              <select id="serviceType" name="serviceType" onchange="toggleTimeSlot()" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none">
+                <option value="Doorstep Service (At Home/Office)">Doorstep Service (At Home/Office)</option>
+                <option value="Pick-up &amp; Drop Service">Pick-up &amp; Drop Service</option>
+                <option value="Emergency Repair / Breakdown">Emergency Repair / Breakdown</option>
+              </select>
+            </div>
+          </div>
 
-<!-- Interactive Calendar Date & Time Slot Selection Side-by-Side -->
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-<div id="dateContainer" class="min-w-0">
-<label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Preferred Service Date *</label>
-<div class="relative w-full">
-<input type="date" id="serviceDate" name="serviceDate" required onclick="this.showPicker && this.showPicker()" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none cursor-pointer disabled:bg-gray-800 disabled:text-gray-500 disabled:cursor-not-allowed">
-</div>
-</div>
-<div id="timeSlotContainer" class="min-w-0">
-<label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Preferred Time Slot *</label>
-<select id="timeSlot" name="timeSlot" required class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none disabled:bg-gray-800 disabled:text-gray-500 disabled:cursor-not-allowed">
-<option value="06:00 AM - 07:00 AM">06:00 AM – 07:00 AM</option>
-<option value="07:00 AM - 08:00 AM">07:00 AM – 08:00 AM</option>
-<option value="08:00 AM - 09:00 AM">08:00 AM – 09:00 AM</option>
-<option value="09:00 AM - 10:00 AM">09:00 AM – 10:00 AM</option>
-<option value="10:00 AM - 11:00 AM">10:00 AM – 11:00 AM</option>
-<option value="11:00 AM - 12:00 PM">11:00 AM – 12:00 PM</option>
-<option value="12:00 PM - 01:00 PM">12:00 PM – 01:00 PM</option>
-<option value="01:00 PM - 02:00 PM">01:00 PM – 02:00 PM</option>
-<option value="02:00 PM - 03:00 PM">02:00 PM – 03:00 PM</option>
-<option value="03:00 PM - 04:00 PM">03:00 PM – 04:00 PM</option>
-<option value="04:00 PM - 05:00 PM">04:00 PM – 05:00 PM</option>
-<option value="05:00 PM - 06:00 PM">05:00 PM – 06:00 PM</option>
-<option value="06:00 PM - 07:00 PM">06:00 PM – 07:00 PM</option>
-<option value="07:00 PM - 08:00 PM">07:00 PM – 08:00 PM</option>
-</select>
-<p id="emergencySlotNote" class="hidden text-xs text-brandOrange font-semibold mt-1.5">⚡ Emergency Breakdown: Date & time slot disabled for immediate priority dispatch!</p>
-</div>
-</div>
+          <!-- Interactive Calendar Date & Time Slot Selection Side-by-Side -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div id="dateContainer" class="min-w-0">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Preferred Service Date *</label>
+              <div class="relative w-full">
+                <input type="date" id="serviceDate" name="serviceDate" required onclick="this.showPicker && this.showPicker()" class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none cursor-pointer disabled:bg-gray-800 disabled:text-gray-500 disabled:cursor-not-allowed">
+              </div>
+            </div>
+            <div id="timeSlotContainer" class="min-w-0">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200 mb-1.5 sm:mb-2">Preferred Time Slot *</label>
+              <select id="timeSlot" name="timeSlot" required class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-sm sm:text-base text-white focus:ring-2 focus:ring-brandOrange focus:outline-none disabled:bg-gray-800 disabled:text-gray-500 disabled:cursor-not-allowed">
+                <option value="06:00 AM - 07:00 AM">06:00 AM – 07:00 AM</option>
+                <option value="07:00 AM - 08:00 AM">07:00 AM – 08:00 AM</option>
+                <option value="08:00 AM - 09:00 AM">08:00 AM – 09:00 AM</option>
+                <option value="09:00 AM - 10:00 AM">09:00 AM – 10:00 AM</option>
+                <option value="10:00 AM - 11:00 AM">10:00 AM – 11:00 AM</option>
+                <option value="11:00 AM - 12:00 PM">11:00 AM – 12:00 PM</option>
+                <option value="12:00 PM - 01:00 PM">12:00 PM – 01:00 PM</option>
+                <option value="01:00 PM - 02:00 PM">01:00 PM – 02:00 PM</option>
+                <option value="02:00 PM - 03:00 PM">02:00 PM – 03:00 PM</option>
+                <option value="03:00 PM - 04:00 PM">03:00 PM – 04:00 PM</option>
+                <option value="04:00 PM - 05:00 PM">04:00 PM – 05:00 PM</option>
+                <option value="05:00 PM - 06:00 PM">05:00 PM – 06:00 PM</option>
+                <option value="06:00 PM - 07:00 PM">06:00 PM – 07:00 PM</option>
+                <option value="07:00 PM - 08:00 PM">07:00 PM – 08:00 PM</option>
+              </select>
+              <p id="emergencySlotNote" class="hidden text-xs text-brandOrange font-semibold mt-1.5">⚡ Emergency Breakdown: Date &amp; time slot disabled for immediate priority dispatch!</p>
+            </div>
+          </div>
 
-<!-- Location Picker Button & Address Box -->
-<div class="space-y-2.5 sm:space-y-3">
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-<label class="block text-xs sm:text-sm font-bold text-gray-200">Pin Service Location in North Vizag *</label>
-<button type="button" onclick="openGitHubLocationPicker()" class="w-full sm:w-auto justify-center bg-brandOrange hover:bg-orange-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition flex items-center space-x-1.5 shadow-md">
-<span>📍</span>
-<span>Use My Current GPS Location</span>
-</button>
-</div>
-<p class="text-[11px] sm:text-xs text-gray-400">Click the button above to open our GPS map picker, tap your exact location, and click Confirm to auto-fill!</p>
+          <!-- Location Picker Button & Address Box -->
+          <div class="space-y-2.5 sm:space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <label class="block text-xs sm:text-sm font-bold text-gray-200">Pin Service Location in North Vizag *</label>
+              <button type="button" onclick="openGitHubLocationPicker()" class="w-full sm:w-auto justify-center bg-brandOrange hover:bg-orange-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition flex items-center space-x-1.5 shadow-md cursor-pointer">
+                <span>📍</span>
+                <span>Use My Current GPS Location</span>
+              </button>
+            </div>
+            <p class="text-[11px] sm:text-xs text-gray-400">Click the button above to open our GPS map picker, tap your exact location, and click Confirm to auto-fill!</p>
 
-<div>
-<textarea id="address" name="address" rows="3" required placeholder="Your detected GPS location & maps link will appear here automatically when you click the button above..." class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-xs sm:text-sm text-gray-200 focus:ring-2 focus:ring-brandOrange focus:outline-none"></textarea>
-</div>
-</div>
+            <div>
+              <textarea id="address" name="address" rows="3" required placeholder="Your detected GPS location &amp; maps link will appear here automatically when you click the button above..." class="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-brandDark border border-gray-700 text-xs sm:text-sm text-gray-200 focus:ring-2 focus:ring-brandOrange focus:outline-none"></textarea>
+            </div>
+          </div>
 
-<button type="submit" id="submitBtn" class="w-full bg-brandOrange hover:bg-orange-600 text-white font-extrabold py-3.5 sm:py-4 rounded-xl shadow-lg transition text-center text-sm sm:text-base flex items-center justify-center space-x-2">
-<span>🚀 Submit Booking Request</span>
-</button>
+          <button type="submit" id="submitBtn" class="w-full bg-brandOrange hover:bg-orange-600 text-white font-extrabold py-3.5 sm:py-4 rounded-xl shadow-lg transition text-center text-sm sm:text-base flex items-center justify-center space-x-2 cursor-pointer">
+            <span>🚀 Submit Booking Request</span>
+          </button>
 
-<!-- Success Message Box -->
-<div id="success-box" class="hidden bg-green-950/60 border border-green-600 text-green-200 p-3.5 sm:p-4 rounded-xl text-center text-xs sm:text-sm font-medium">
-🎉 Thank you! Your booking request with your pinned map location has been securely logged & emailed!
-</div>
+          <!-- Success Message Box -->
+          <div id="success-box" class="hidden bg-green-950/60 border border-green-600 text-green-200 p-3.5 sm:p-4 rounded-xl text-center text-xs sm:text-sm font-medium">
+            🎉 Thank you! Your booking request with your pinned map location has been securely logged &amp; emailed!
+          </div>
 
-<!-- Error Message Box -->
-<div id="error-box" class="hidden bg-red-950/60 border border-red-600 text-red-200 p-3.5 sm:p-4 rounded-xl text-center text-xs sm:text-sm font-medium">
-⚠️ Oops! Something went wrong submitting your booking. Please try again or call our helpline directly.
-</div>
-</form>
+          <!-- Error Message Box -->
+          <div id="error-box" class="hidden bg-red-950/60 border border-red-600 text-red-200 p-3.5 sm:p-4 rounded-xl text-center text-xs sm:text-sm font-medium">
+            ⚠️ Oops! Something went wrong submitting your booking. Please try again or call our helpline directly.
+          </div>
+        </form>
 
-<!-- Back to Main Website Link -->
-<div class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-center">
-<a href="https://www.gearupmoto.info/" target="_blank" rel="noopener noreferrer" onclick="openMainWebsite(event)" class="text-gray-400 hover:text-brandOrange font-semibold transition inline-flex items-center space-x-1.5 cursor-pointer">
-<span>← Visit Full GearUp Moto Website</span>
-</a>
-<div class="flex items-center justify-center flex-wrap gap-4">
-<a href="tel:+916305221347" class="text-gray-300 hover:text-brandOrange font-bold transition">📞 +91 6305221347</a>
-<a href="https://wa.me/916305221347?text=Hi%20GearUp%20Moto,%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 font-bold transition">💬 WhatsApp</a>
-</div>
-</div>
-</div>
-</div>
-</section>
+        <!-- Back to Main Website Link -->
+        <div class="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-center">
+          <a href="https://www.gearupmoto.info/" target="_blank" rel="noopener noreferrer" onclick="openMainWebsite(event)" class="text-gray-400 hover:text-brandOrange font-semibold transition inline-flex items-center space-x-1.5 cursor-pointer">
+            <span>← Visit Full GearUp Moto Website</span>
+          </a>
+          <div class="flex items-center justify-center flex-wrap gap-4">
+            <a href="tel:+916305221347" class="text-gray-300 hover:text-brandOrange font-bold transition">📞 +91 6305221347</a>
+            <a href="https://wa.me/916305221347?text=Hi%20GearUp%20Moto,%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 font-bold transition">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- JavaScript for Google Sheets, Logo Formatting, & Fast Booking Integration -->
-<script>
-// =========================================================================
-const MAIN_WEBSITE_URL = "https://www.gearupmoto.info/";
-const LOGO_IMAGE_URL = "https://drive.google.com/file/d/1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw/view?usp=sharing";
-const GITHUB_LOCATION_PICKER_URL = "https://gearup-moto.github.io/get-location/";
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzkqz8QFm4EKf5tt6Zn3-ZZXjFQwPpDFFWP9Xt5WBwNnw6MrQQL_anlDl16WX7bpuzo/exec";
-// =========================================================================
+  <!-- JavaScript for Google Sheets, Logo Formatting, & Fast Booking Integration -->
+  <script>
+    // =========================================================================
+    const MAIN_WEBSITE_URL = "https://www.gearupmoto.info/";
+    const LOGO_IMAGE_URL = "https://drive.google.com/file/d/1Ug1dqZFgPll-1KI8WhqWuvL7gJrOi1hw/view?usp=sharing";
+    const GITHUB_LOCATION_PICKER_URL = "https://gearup-moto.github.io/get-location/";
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzkqz8QFm4EKf5tt6Zn3-ZZXjFQwPpDFFWP9Xt5WBwNnw6MrQQL_anlDl16WX7bpuzo/exec";
+    // =========================================================================
 
-// Safely navigate to the main website bypassing Google Sites iframe sandbox restrictions
-function openMainWebsite(event) {
-if (event) event.preventDefault();
-try {
-if (window.top && window.top !== window.self) {
-window.top.location.href = MAIN_WEBSITE_URL;
-return;
-}
-} catch (e) {
-// Google Sites cross-origin iframe blocks window.top; fall back to opening a new tab
-}
-window.open(MAIN_WEBSITE_URL, '_blank', 'noopener,noreferrer');
-}
+    function openMainWebsite(event) {
+      if (event) event.preventDefault();
+      try {
+        if (window.top && window.top !== window.self) {
+          window.top.location.href = MAIN_WEBSITE_URL;
+          return;
+        }
+      } catch (e) {
+        // Cross-origin iframe blocks window.top; fall back to new tab
+      }
+      window.open(MAIN_WEBSITE_URL, '_blank', 'noopener,noreferrer');
+    }
 
-function formatGoogleDriveImageUrl(url) {
-if (!url || url.startsWith("PASTE_YOUR_")) return null;
-const fileIdMatch = url.match(//d/([a-zA-Z0-9_-]+)/) || url.match(/id=([a-zA-Z0-9_-]+)/);
-if (fileIdMatch && fileIdMatch[1]) {
-return https://drive.google.com/thumbnail?id=${fileIdMatch[1]}&sz=w1600`;
-}
-return url;
-}
+    function formatGoogleDriveImageUrl(url) {
+      if (!url || url.startsWith("PASTE_YOUR_")) return null;
+      const fileIdMatch = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/id=([a-zA-Z0-9_-]+)/);
+      if (fileIdMatch && fileIdMatch[1]) {
+        return `https://drive.google.com/thumbnail?id=${fileIdMatch[1]}&sz=w1600`;
+      }
+      return url;
+    }
 
-window.addEventListener('DOMContentLoaded', () => {
-// Initialize Logo URL
-const directLogoUrl = formatGoogleDriveImageUrl(LOGO_IMAGE_URL);
-if (directLogoUrl) {
-const bookingLogo = document.getElementById('bookingLogoImg');
-if (bookingLogo) bookingLogo.src = directLogoUrl;
-}
+    window.addEventListener('DOMContentLoaded', () => {
+      const directLogoUrl = formatGoogleDriveImageUrl(LOGO_IMAGE_URL);
+      if (directLogoUrl) {
+        const bookingLogo = document.getElementById('bookingLogoImg');
+        if (bookingLogo) bookingLogo.src = directLogoUrl;
+      }
 
-// Set minimum date to today and default value to today
-const dateInput = document.getElementById('serviceDate');
-if (dateInput) {
-const today = new Date().toISOString().split('T')[0];
-dateInput.value = today;
-dateInput.min = today;
-}
-});
+      const dateInput = document.getElementById('serviceDate');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.value = today;
+        dateInput.min = today;
+      }
+    });
 
-// Open GitHub GPS Picker in a popup window
-function openGitHubLocationPicker() {
-const width = 600;
-const height = 700;
-const left = (window.screen.width - width) / 2;
-const top = (window.screen.height - height) / 2;
-function openGitHubLocationPicker() {   const width = 600;   const height = 700;   const left = (window.screen.width - width) / 2;   const top = (window.screen.height - height) / 2;   window.open(     GITHUB_LOCATION_PICKER_URL,     'GearUpGPSExtractor',     `width=${width},height=${height},top=${top},left=${left},resizable=yes,scrollbars=yes`   ); }
-}
+    function openGitHubLocationPicker() {
+      const width = 600;
+      const height = 700;
+      const left = Math.max(0, (window.screen.width - width) / 2);
+      const top = Math.max(0, (window.screen.height - height) / 2);
+      const popup = window.open(
+        GITHUB_LOCATION_PICKER_URL,
+        'GearUpGPSExtractor',
+        `width=${width},height=${height},top=${top},left=${left},resizable=yes,scrollbars=yes`
+      );
 
-// Listen for message from GitHub location picker popup
-window.addEventListener('message', function(event) {
-if (event.data && event.data.type === 'GEARUP_LOCATION_SELECTED') {
-const addressBox = document.getElementById('address');
-if (addressBox) {
-addressBox.value = event.data.address;
-}
-}
-});
+      // Mobile browsers often block popups; fall back to a new tab
+      if (!popup || popup.closed || typeof popup.closed === 'undefined') {
+        window.open(GITHUB_LOCATION_PICKER_URL, '_blank', 'noopener,noreferrer');
+      }
+    }
 
-// Toggle Date and Time Slot availability based on Service Type
-function toggleTimeSlot() {
-const serviceType = document.getElementById('serviceType').value;
-const dateInput = document.getElementById('serviceDate');
-const timeSlotSelect = document.getElementById('timeSlot');
-const emergencyNote = document.getElementById('emergencySlotNote');
+    window.addEventListener('message', function(event) {
+      if (event.data && event.data.type === 'GEARUP_LOCATION_SELECTED') {
+        const addressBox = document.getElementById('address');
+        if (addressBox) {
+          addressBox.value = event.data.address;
+        }
+      }
+    });
 
-if (serviceType === 'Emergency Repair / Breakdown') {
-dateInput.disabled = true;
-dateInput.required = false;
-timeSlotSelect.disabled = true;
-timeSlotSelect.required = false;
-emergencyNote.classList.remove('hidden');
-} else {
-dateInput.disabled = false;
-dateInput.required = true;
-timeSlotSelect.disabled = false;
-timeSlotSelect.required = true;
-emergencyNote.classList.add('hidden');
-}
-}
+    function toggleTimeSlot() {
+      const serviceType = document.getElementById('serviceType').value;
+      const dateInput = document.getElementById('serviceDate');
+      const timeSlotSelect = document.getElementById('timeSlot');
+      const emergencyNote = document.getElementById('emergencySlotNote');
 
-async function handleFormSubmit(event) {
-if (event) event.preventDefault();
+      if (serviceType === 'Emergency Repair / Breakdown') {
+        dateInput.disabled = true;
+        dateInput.required = false;
+        timeSlotSelect.disabled = true;
+        timeSlotSelect.required = false;
+        emergencyNote.classList.remove('hidden');
+      } else {
+        dateInput.disabled = false;
+        dateInput.required = true;
+        timeSlotSelect.disabled = false;
+        timeSlotSelect.required = true;
+        emergencyNote.classList.add('hidden');
+      }
+    }
 
-const submitBtn = document.getElementById('submitBtn');
-const successBox = document.getElementById('success-box');
-const errorBox = document.getElementById('error-box');
+    async function handleFormSubmit(event) {
+      if (event) event.preventDefault();
 
-if (successBox) successBox.classList.add('hidden');
-if (errorBox) errorBox.classList.add('hidden');
+      const submitBtn = document.getElementById('submitBtn');
+      const successBox = document.getElementById('success-box');
+      const errorBox = document.getElementById('error-box');
 
-const addressElem = document.getElementById('address');
-const nameElem = document.getElementById('fullName');
-const phoneElem = document.getElementById('phoneNumber');
-const vehicleElem = document.getElementById('vehicleModel');
-const serviceElem = document.getElementById('serviceType');
-const dateElem = document.getElementById('serviceDate');
-const timeSlotElem = document.getElementById('timeSlot');
+      if (successBox) successBox.classList.add('hidden');
+      if (errorBox) errorBox.classList.add('hidden');
 
-const selectedService = serviceElem ? serviceElem.value : '';
-const selectedDate = selectedService === 'Emergency Repair / Breakdown' ? 'Immediate / Emergency' : (dateElem ? dateElem.value : '');
-const selectedTime = selectedService === 'Emergency Repair / Breakdown' ? 'Immediate / Emergency Priority' : (timeSlotElem ? timeSlotElem.value : '');
+      const addressElem = document.getElementById('address');
+      const nameElem = document.getElementById('fullName');
+      const phoneElem = document.getElementById('phoneNumber');
+      const vehicleElem = document.getElementById('vehicleModel');
+      const serviceElem = document.getElementById('serviceType');
+      const dateElem = document.getElementById('serviceDate');
+      const timeSlotElem = document.getElementById('timeSlot');
 
-const formData = {
-fullName: nameElem ? nameElem.value : '',
-phoneNumber: phoneElem ? phoneElem.value : '',
-vehicleModel: vehicleElem ? vehicleElem.value : '',
-serviceType: selectedService,
-serviceDate: selectedDate,
-timeSlot: selectedTime,
-address: addressElem ? addressElem.value : ''
-};
+      const selectedService = serviceElem ? serviceElem.value : '';
+      const selectedDate = selectedService === 'Emergency Repair / Breakdown' ? 'Immediate / Emergency' : (dateElem ? dateElem.value : '');
+      const selectedTime = selectedService === 'Emergency Repair / Breakdown' ? 'Immediate / Emergency Priority' : (timeSlotElem ? timeSlotElem.value : '');
 
-try {
-if (submitBtn) {
-submitBtn.disabled = true;
-submitBtn.innerText = "Submitting Booking...";
-}
+      const formData = {
+        fullName: nameElem ? nameElem.value : '',
+        phoneNumber: phoneElem ? phoneElem.value : '',
+        vehicleModel: vehicleElem ? vehicleElem.value : '',
+        serviceType: selectedService,
+        serviceDate: selectedDate,
+        timeSlot: selectedTime,
+        address: addressElem ? addressElem.value : ''
+      };
 
-await fetch(GOOGLE_SCRIPT_URL, {
-method: 'POST',
-mode: 'no-cors',
-headers: {
-'Content-Type': 'application/json'
-},
-body: JSON.stringify(formData)
-});
+      try {
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerText = "Submitting Booking...";
+        }
 
-if (successBox) successBox.classList.remove('hidden');
-if (successBox) {
-window.scrollTo({ top: successBox.offsetTop - 100, behavior: 'smooth' });
-}
-} catch (err) {
-console.warn("Network notice:", err);
-if (errorBox) errorBox.classList.remove('hidden');
-} finally {
-if (submitBtn) {
-submitBtn.disabled = false;
-submitBtn.innerHTML = "🚀 Submit Booking Request";
-}
-}
-}
-</script>
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(formData)
+        });
+
+        if (successBox) {
+          successBox.classList.remove('hidden');
+          window.scrollTo({ top: successBox.offsetTop - 100, behavior: 'smooth' });
+        }
+      } catch (err) {
+        console.warn("Network notice:", err);
+        if (errorBox) errorBox.classList.remove('hidden');
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = "🚀 Submit Booking Request";
+        }
+      }
+    }
+  </script>
 </body>
 </html>
